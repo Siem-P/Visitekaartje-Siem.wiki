@@ -1,0 +1,5 @@
+* [🔍 Analyseren](https://github.com/Siem-P/Visitekaartje-Siem/wiki/Analyseren)
+* [🎨 Ontwerpen](https://github.com/Siem-P/Visitekaartje-Siem/wiki/Ontwerpen)
+* [🛠️ Bouwen](https://github.com/Siem-P/Visitekaartje-Siem/wiki/Bouwen)
+* [🔗 Integreren](https://github.com/Siem-P/Visitekaartje-Siem/wiki/Integreren)
+* [🧪 Testen](https://github.com/Siem-P/Visitekaartje-Siem/wiki/Testen)
